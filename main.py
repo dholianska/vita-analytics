@@ -12,7 +12,7 @@ def generate_data():
 def main():
     print("\nchoose an analysis tool:")
     print("1. iqr (outliers + aov) ")
-    print("2. ")
+    print("2. retention rate (cohort) ")
     print("3.")
     
     choice = input("\nyout choice: ").strip()
@@ -22,8 +22,8 @@ def main():
             print("\nexecuting iqr.py...")
             subprocess.run([sys.executable, "analytics/iqr.py"])
         case "2":
-            print("\nexecuting file2.py...")
-            subprocess.run([sys.executable, "file2.py"])
+            print("\nexecuting retention_rate.py...")
+            subprocess.run([sys.executable, "analytics/retention_rate.py"])
         case "3":
             print("process ended.")
             sys.exit()
