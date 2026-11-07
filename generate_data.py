@@ -95,4 +95,11 @@ print(f"згенеровано подій: {len(df_events)}")
 print(f"згенеровано замовлень: {len(df_orders)}")
 print(f"згенеровано підписок: {len(df_subs)}")
 
-print(df_subs)
+conn = sqlite3.connect('vita_analytics.db')
+
+df_users.to_sql('users', conn, if_exists='replace', index=False)
+df_events.to_sql('events', conn, if_exists='replace', index=False)
+df_orders.to_sql('orders', conn, if_exists='replace', index=False)
+df_subs.to_sql('subscriptions', conn, if_exists='replace', index=False)
+
+conn.close()
