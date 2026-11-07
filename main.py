@@ -20,7 +20,7 @@ def main():
     match choice:
         case "1":
             print("\nexecuting iqr.py...")
-            subprocess.run([sys.executable, "iqr.py"])
+            subprocess.run([sys.executable, "analytics/iqr.py"])
         case "2":
             print("\nexecuting file2.py...")
             subprocess.run([sys.executable, "file2.py"])
