@@ -90,10 +90,10 @@ df_events = pd.DataFrame(events)
 df_orders = pd.DataFrame(orders)
 df_subs = pd.DataFrame(subscriptions)
 
-print(f"згенеровано користувачів: {len(df_users)}")
-print(f"згенеровано подій: {len(df_events)}")
-print(f"згенеровано замовлень: {len(df_orders)}")
-print(f"згенеровано підписок: {len(df_subs)}")
+print(f"users generated: {len(df_users)}")
+print(f"events generated: {len(df_events)}")
+print(f"orders generated: {len(df_orders)}")
+print(f"subscriptions generated: {len(df_subs)}")
 
 conn = sqlite3.connect('vita_analytics.db')
 
