@@ -6,7 +6,7 @@ def generate_data():
     print("generating your database...")
     time.sleep(1)
     print("adding test information...\n")
-    subprocess.run([sys.executable, "generate_data.py"])
+    subprocess.run([sys.executable, "src/generate_data.py"])
     print("\nlocal database is ready for use.")
 
 def main():
