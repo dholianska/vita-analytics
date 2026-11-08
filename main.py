@@ -14,8 +14,9 @@ def main():
     print("1. iqr (outliers + aov) ")
     print("2. retention rate (cohort) ")
     print("3. saas layer (arpu, ltv, churn rate) ")
-    print("4. statistic hypothesis testing (a/b, z-test, u-test) ")
-    print("5. exit ")
+    print("4. statistic hypothesis a/b testing (z-test, u-test) ")
+    print("5. bayesian a/b testing (business logic instead of p-value) ")
+    print("6. exit ")
     
     choice = input("\nyout choice: ").strip()
 
@@ -33,6 +34,9 @@ def main():
                 print("\nexecuting hypothesis_testing.py...")
                 subprocess.run([sys.executable, "analytics/hypothesis_testing.py"])
         case "5":
+                print("\nexecuting bayesian_testing.py...")
+                subprocess.run([sys.executable, "analytics/bayesian_testing.py"])        
+        case "6":
             print("\nexiting...")
             sys.exit()
         case _:
