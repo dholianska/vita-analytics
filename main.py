@@ -13,7 +13,7 @@ def main():
     print("\nchoose an analysis tool:")
     print("1. iqr (outliers + aov) ")
     print("2. retention rate (cohort) ")
-    print("3.")
+    print("3. saas layer (arpu, ltv, churn rate) ")
     
     choice = input("\nyout choice: ").strip()
 
@@ -25,10 +25,13 @@ def main():
             print("\nexecuting retention_rate.py...")
             subprocess.run([sys.executable, "analytics/retention_rate.py"])
         case "3":
-            print("process ended.")
+            print("\nexecuting saas_layer.py...")
+            subprocess.run([sys.executable, "analytics/saas_layer.py"])
+        case "4":
+            print("\nexiting...")
             sys.exit()
         case _:
-            print("incorrect choice! try again.")
+            print("\nincorrect choice! try again.")
 
 if __name__ == "__main__":
     generate_data()
